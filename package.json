@@ -58,7 +58,7 @@
   "devDependencies": {
     "@tsconfig/strictest": "^2.0.9",
     "@types/hosted-git-info": "^3.0.5",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.1.0-beta",
     "@vercel/ncc": "^0.45.0",
     "eslint": "^10.16.0",
