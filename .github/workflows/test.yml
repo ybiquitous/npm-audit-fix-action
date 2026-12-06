@@ -134,6 +134,6 @@ jobs:
           gh pr ready --undo "${pr_url_subprojects}"
 
   lint:
-    uses: ybiquitous/.github/.github/workflows/nodejs-lint-reusable.yml@8deb6d48bcd0a05cf5cd0d5c1ca4711ac32a4c0a # v3.4.0
+    uses: ybiquitous/.github/.github/workflows/nodejs-lint-reusable.yml@9761a5e0a435f7fc4842691945ff4221f4de1c50 # v3.5.1
     permissions:
       contents: read
