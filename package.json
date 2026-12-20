@@ -65,7 +65,7 @@
     "eslint-plugin-n": "^18.6.0",
     "remark-preset-ybiquitous": "^0.5.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.76.0",
     "ybiq": "^22.3.0"
   },
   "lint-staged": {
